@@ -1,0 +1,18 @@
+# Výstupy sestavení
+target/
+out/
+
+# Nastavení IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Systémové soubory
+.DS_Store
+Thumbs.db
+
+# Logy
+*.log
